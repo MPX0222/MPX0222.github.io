@@ -37,12 +37,12 @@
       "stats": {
         "citations": 6,
         "huggingface": {
-          "downloads": 2490,
+          "downloads": 2526,
           "repos": [
             {
               "id": "startlux-models/DecisionPivot",
               "type": "dataset",
-              "downloads": 2490
+              "downloads": 2526
             }
           ]
         }
@@ -193,12 +193,12 @@
       "stats": {
         "citations": 127,
         "huggingface": {
-          "downloads": 10829,
+          "downloads": 10833,
           "repos": [
             {
               "id": "MPX0222forHF/SQL-R1-14B",
               "type": "model",
-              "downloads": 969
+              "downloads": 971
             },
             {
               "id": "MPX0222forHF/SQL-R1-3B",
@@ -208,12 +208,12 @@
             {
               "id": "MPX0222forHF/SQL-R1-7B",
               "type": "model",
-              "downloads": 2581
+              "downloads": 2582
             },
             {
               "id": "MPX0222forHF/SynSQL-Complex-5K",
               "type": "dataset",
-              "downloads": 4442
+              "downloads": 4443
             }
           ]
         }
