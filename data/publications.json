@@ -224,6 +224,12 @@
           "text": "#3 in Databases · Apr. 2025",
           "url": "https://www.alphaxiv.org/abs/2504.08600",
           "date": "2025-04"
+        },
+        {
+          "platform": "huggingface",
+          "text": "#5 in Daily Papers · Apr 14. 2025",
+          "url": "https://huggingface.co/papers/2504.08600",
+          "date": "2025-04"
         }
       ],
       "doi": "https://doi.org/10.52202/085713-5805"
