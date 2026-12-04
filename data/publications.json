@@ -193,22 +193,22 @@
       "stats": {
         "citations": 128,
         "huggingface": {
-          "downloads": 10910,
+          "downloads": 10916,
           "repos": [
             {
               "id": "MPX0222forHF/SQL-R1-14B",
               "type": "model",
-              "downloads": 974
+              "downloads": 975
             },
             {
               "id": "MPX0222forHF/SQL-R1-3B",
               "type": "model",
-              "downloads": 2840
+              "downloads": 2843
             },
             {
               "id": "MPX0222forHF/SQL-R1-7B",
               "type": "model",
-              "downloads": 2586
+              "downloads": 2588
             },
             {
               "id": "MPX0222forHF/SynSQL-Complex-5K",
