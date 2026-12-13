@@ -924,6 +924,16 @@ button.pub-link {
     left: 0;
 }
 
+.research-interests {
+    margin: 0.6rem 0;
+    padding-left: 1.5rem;
+}
+
+.research-interests li {
+    margin-bottom: 0;
+    line-height: inherit;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
     .container {
