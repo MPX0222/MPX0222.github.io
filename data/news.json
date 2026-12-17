@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "date": "Dec. 2026",
+      "image": "images/conference/ICLR-logo.svg",
+      "content": [
+        {
+          "type": "paper",
+          "text": "🔥 One research paper",
+          "link": "",
+          "title": "",
+          "venue": "was accepted by ICLR 2027. We will soon release the paper, code repository and related resources! See our work in San Francisco!"
+        }
+      ]
+    },
+    {
       "date": "Aug. 2026",
       "image": "images/conference/emnlp-2026.png",
       "content": [
