@@ -1,6 +1,14 @@
 {
   "activities": [
     {
+      "category": "Workshop",
+      "items": [
+        {
+          "description": "Tencent Hy Workshop"
+        }
+      ]
+    },
+    {
       "category": "Exhibition",
       "items": [
         {

@@ -3648,6 +3648,16 @@ body.modal-open {
     border-left-color: #d97706;
 }
 
+.activity-compact-tag.workshop {
+    color: #2563eb;
+    border-left-color: #2563eb;
+}
+
+[data-theme="dark"] .activity-compact-tag.workshop {
+    color: #60a5fa;
+    border-left-color: #60a5fa;
+}
+
 .activity-description {
     font-family: var(--font-sansation);
     font-size: 0.85rem;
