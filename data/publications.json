@@ -35,7 +35,7 @@
         }
       },
       "stats": {
-        "citations": 7,
+        "citations": 6,
         "huggingface": {
           "downloads": 3681,
           "repos": [
@@ -121,7 +121,7 @@
         }
       },
       "stats": {
-        "citations": 3
+        "citations": 4
       },
       "doi": "10.48550/arXiv.2607.10286"
     },
@@ -191,7 +191,7 @@
         }
       },
       "stats": {
-        "citations": 133,
+        "citations": 134,
         "huggingface": {
           "downloads": 12897,
           "repos": [
@@ -269,7 +269,7 @@
         }
       },
       "stats": {
-        "citations": 287
+        "citations": 288
       },
       "doi": "10.1109/tkde.2025.3592032"
     },
